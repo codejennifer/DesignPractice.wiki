@@ -42,6 +42,7 @@ This is a simple, minimalist color palette. Shades of blue dominate, providing a
 <h4>Primary colors</h4>
 This palette’s primary colors are blue, gray, and white. Blue is commonly associated with trust, confidence, and sincerity; it is also used to represent calmness and responsibility.
 
+
 [insert color snippets here ]
 
 <h4> Secondary colors </h4>
