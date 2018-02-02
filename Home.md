@@ -1,15 +1,3 @@
-<h2>Accessibility</h2>
-Accessibility tips to help you deliver delightful experiences to all users.
-
-<h4>Hiding and showing content</h4>
-There will be cases in which you will need to selectively “show” and “hide” content by either removing it from the visual flow or preventing screen readers from reading it. We have settled on the following conventions for each use case:
-
-| Visual browsers | Screen readers | Solution                                                                                                                                                                      |
-|-----------------|----------------|-----------------------------------------------|
-| hide            | hide           | Add the boolean hidden attribute to dynamically hide content from all users. Remove the attribute to show it again.                                                           |
-| show            | hide           | Use the aria-hidden="true" attribute to “hide” content from screen readers while keeping it visually perceivable.                                                             |
-| hide            | show           | Use the usa-sr-only class to show content to screen readers only. This removes the content from the visual flow of the document but retains its legibility by screen readers. |
-
 <h2>Typography</h2>
 
 USCIS websites have common typographic needs: clear and consistent headings, highly legible body paragraphs, clear labels, and easy-to-use input fields. We recommend a font system that uses two open-source font families: Source Sans Pro and Merriweather, both of which are designed for legibility and can beautifully adapt to a variety of visual styles.
@@ -42,7 +30,6 @@ This is a simple, minimalist color palette. Shades of blue dominate, providing a
 <h4>Primary colors</h4>
 This palette’s primary colors are blue, gray, and white. Blue is commonly associated with trust, confidence, and sincerity; it is also used to represent calmness and responsibility.
 
-
 [insert color snippets here ]
 
 <h4> Secondary colors </h4>
@@ -56,7 +43,7 @@ WCAG (Web Content Accessibility Guidelines) ensure that content is accessible by
 
 The options below offer color palette combinations that fall within the range of Section 508 compliant foreground/background color contrast ratios. To ensure that text remains accessible, use only these permitted color combinations.
 
-If you choose to customize beyond this palette, this color contrast tool is a useful resource for testing the compliance of any color combination.
+If you choose to customize beyond this palette, this [color contrast tool](http://webaim.org/resources/contrastchecker/) is a useful resource for testing the compliance of any color combination.
 
 
 <h2>Search bar</h2>
@@ -82,6 +69,8 @@ Always include the word “search” inside the <button> element for screen read
 * Even if the search bar isn’t visually displaying a label, the form field should include a label for screen reader users.
 The search button itself should be a submit button for the form to reduce the number of keystrokes required to use the form.
 
+<h2>Iconography</h2>
+
 <h2>Side navigation</h2>
 Hierarchical, vertical navigation to place at the side of a page.
 
@@ -104,3 +93,57 @@ Guidance
 * Indicate where a user is within the navigational hierarchy. Use the “active” state to show users which page they have navigated to.
 * Keep the navigation links short. They can be shorter derivatives of page titles themselves.
 * If the navigation hierarchy is too long, users may miss items at the bottom. If it’s too deep, users may miss items that require too many clicks. Usability test to find the right balance between breadth and depth.
+
+<h2>Buttons</h2>
+Buttons are used as triggers for actions. Depending on the use case, buttons contain a label and/or an icon. There are a variety of styles, sizes, and variations that can be used for different situations.
+
+All button labels are sentence case. They should be as short as possible while clearly explaining what will happen when the button is clicked.
+
+<h4>Button styles</h4>
+There are 6 button styles:
+
+Default, the general button style.
+Primary, indicates the critical, or most important action on a form/page.
+Danger, indicates a dangerous, generally destructive action, such as deleting.
+Success, indicates a positive action.
+Warning, indicates an action that may have some side effects, such as giving a user admin access.
+Link, used for non-critical actions. Useful for keeping the interface simple.
+
+All buttons are prefixed with the btn class. The btn class can be applied to any element. Try to use <button> elements when an action won’t change the URL/route, and <a> elements when the action will change the URL/route.
+
+Button sizes
+There are 4 different button sizes:
+
+Large, use the btn-lg class.
+Normal, no extra classes necessary.
+Small, use the btn-sm class.
+Extra small, use the btn-xs class.
+
+http://uspto.github.io/designpatterns/1.x/docs/components/buttons.html
+
+<h2>Accessibility</h2>
+Accessibility tips to help you deliver delightful experiences to all users.
+
+<h4>508 Helpful Information</h4>
+Checkout the Office of Accessible Systems & Technology (OAST) home page. 
+Get a copy of DHS Section 508 Application Testing Process
+Read and become very familiar with pages 22-76; this is the Test Script and explains the standards and testing procedures.
+If you intend on taking the Section 508 Trusted Tester training course, it is a good idea to know, practice, and get familiar with the testing process before taking the course.
+
+<h5>Useful Links</h5>
+OAST (Office of Accessible Systems & Technology - DHS accessibility authority)
+OAST's Test Script (DHS Section 508 Testing Process)
+DHS Testing Tools (installation and setup instructions)
+WAF (Web Accessibility Favelets)
+US Access Board (fed agency that promotes accessibility and sets the 508 standards)
+The Paciello group (WAT creators)
+Web Accessibility Toolbar or OAST's copy (sorry, only IE for now)
+WAT contrast analyzer (stand alone color contrast analyzer)
+<h4>Hiding and showing content</h4>
+There will be cases in which you will need to selectively “show” and “hide” content by either removing it from the visual flow or preventing screen readers from reading it. We have settled on the following conventions for each use case:
+
+| Visual browsers | Screen readers | Solution                                                                                                                                                                      |
+|-----------------|----------------|-----------------------------------------------|
+| hide            | hide           | Add the boolean hidden attribute to dynamically hide content from all users. Remove the attribute to show it again.                                                           |
+| show            | hide           | Use the aria-hidden="true" attribute to “hide” content from screen readers while keeping it visually perceivable.                                                             |
+| hide            | show           | Use the usa-sr-only class to show content to screen readers only. This removes the content from the visual flow of the document but retains its legibility by screen readers. |
