@@ -1,3 +1,15 @@
+<h2>Accessibility</h2>
+Accessibility tips to help you deliver delightful experiences to all users.
+
+<h4>Hiding and showing content</h4>
+There will be cases in which you will need to selectively “show” and “hide” content by either removing it from the visual flow or preventing screen readers from reading it. We have settled on the following conventions for each use case:
+
+| Visual browsers | Screen readers | Solution                                                                                                                                                                      |
+|-----------------|----------------|-----------------------------------------------|
+| hide            | hide           | Add the boolean hidden attribute to dynamically hide content from all users. Remove the attribute to show it again.                                                           |
+| show            | hide           | Use the aria-hidden="true" attribute to “hide” content from screen readers while keeping it visually perceivable.                                                             |
+| hide            | show           | Use the usa-sr-only class to show content to screen readers only. This removes the content from the visual flow of the document but retains its legibility by screen readers. |
+
 <h2>Typography</h2>
 
 USCIS websites have common typographic needs: clear and consistent headings, highly legible body paragraphs, clear labels, and easy-to-use input fields. We recommend a font system that uses two open-source font families: Source Sans Pro and Merriweather, both of which are designed for legibility and can beautifully adapt to a variety of visual styles.
@@ -69,3 +81,25 @@ Always include the word “search” inside the <button> element for screen read
 * Even if the search bar isn’t visually displaying a label, the form field should include a label for screen reader users.
 The search button itself should be a submit button for the form to reduce the number of keystrokes required to use the form.
 
+<h2>Side navigation</h2>
+Hierarchical, vertical navigation to place at the side of a page.
+
+<h4>Implementation</h4>
+The width of the current menu item’s highlight border is set with the $sidenav-current-border-width variable.
+
+<h4>Accessibility</h4>
+Ensure the side navigational system is keyboard accessible. Users should be able to tab through each link.
+
+<h3>Usability</h3>
+<h4>When to use</h4>
+* To display a navigational hierarchy with one to three levels.
+* To display the “sub-navigation” within a section of the website.
+
+When to consider something else
+* If the site has fewer than five pages, consider organizing the page without a navigational hierarchy.
+* If your page already has a horizontal and vertical navigation bar, consider ways to simplify your navigation system.
+* If your content is within a frame or sub-area of a page, consider ways to simplify your navigation system.
+Guidance
+* Indicate where a user is within the navigational hierarchy. Use the “active” state to show users which page they have navigated to.
+* Keep the navigation links short. They can be shorter derivatives of page titles themselves.
+* If the navigation hierarchy is too long, users may miss items at the bottom. If it’s too deep, users may miss items that require too many clicks. Usability test to find the right balance between breadth and depth.
